@@ -1,0 +1,6 @@
+@AboriginalArtGalleryAPI_HostAddress = http://localhost:5036
+
+GET {{AboriginalArtGalleryAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
